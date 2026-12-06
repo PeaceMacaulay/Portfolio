@@ -3,33 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Peace Ikueze — Healthcare Data Analyst</title>
-  <meta name="description" content="Peace Ikueze is a healthcare data analyst and licensed Health Information Management Officer in Lagos, Nigeria. Excel, SQL and Power BI.">
-  <meta property="og:title" content="Peace Ikueze — Healthcare Data Analyst">
-  <meta property="og:description" content="Turning health records into insights that improve patient care.">
-  <meta property="og:image" content="assets/og-banner.png">
+  <title>Peace Ikueze | Data Analyst (Power BI, Excel &amp; SQL)</title>
+  <meta name="description" content="Peace Ikueze is a Data Analyst in Lagos, Nigeria specialising in Power BI, Excel, and SQL, backed by a First Class BSc and licensed Health Information Management experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://peacemacaulay.github.io/Portfolio/">
+  <meta property="og:title" content="Peace Ikueze | Data Analyst">
+  <meta property="og:description" content="Turning complex datasets into clear dashboards and business decisions teams can act on. Power BI, Excel &amp; SQL.">
+  <meta property="og:image" content="https://peacemacaulay.github.io/Portfolio/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#top">Skip to content</a>
 
   <!-- NAV -->
-  <header class="nav">
+  <header class="nav" id="site-nav">
     <div class="wrap nav__inner">
       <a href="#top" class="brand">
         <span class="brand__mark" aria-hidden="true">P</span>
         <span>Peace Ikueze</span>
       </a>
-      <nav class="nav__links">
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work">Case Studies</a>
+        <a href="#sandbox">Live Explorer</a>
         <a href="#about">About</a>
-        <a href="#process">How I work</a>
-        <a href="#work">Projects</a>
-        <a href="#credentials">Credentials</a>
+        <a href="#process">Workflow</a>
+        <a href="#journey">Experience</a>
       </nav>
-      <a href="#contact" class="btn btn--fill btn--sm">Get in touch</a>
+
+      <div class="nav__right">
+        <span class="nav__clock" aria-label="Local time in Lagos">
+          <span class="clock-dot" aria-hidden="true"></span>
+          <span>Lagos</span>
+          <time id="lagos-time">WAT</time>
+        </span>
+        <a href="#contact" class="btn btn--fill btn--sm">Hire me</a>
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__links wrap" aria-label="Mobile">
+        <a href="#work">Case Studies</a>
+        <a href="#sandbox">Live Explorer</a>
+        <a href="#about">About</a>
+        <a href="#process">Workflow</a>
+        <a href="#journey">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact" class="btn btn--fill">Hire me</a>
+      </nav>
     </div>
   </header>
 
@@ -38,242 +69,777 @@
     <!-- HERO -->
     <section class="hero wrap">
       <div class="hero__text">
-        <p class="tag"><span class="tag__dot"></span>Open to Data Analyst roles · Lagos &amp; remote</p>
+        <p class="tag"><span class="tag__dot" aria-hidden="true"></span>Open to Data Analyst &amp; BI roles · Lagos &amp; remote</p>
         <h1 class="display">
-          Turning health records into
-          <em>insights that improve care.</em>
+          Turning raw data into
+          <span class="accent">decisions teams can act on.</span>
         </h1>
         <p class="hero__lead">
-          I'm Peace, a healthcare data analyst and licensed Health Information Management Officer.
-          I clean, analyse and visualise health data with Excel, SQL and Power BI.
+          I'm Peace Ikueze, a <strong>Data Analyst</strong> specialising in Power BI, Excel, and SQL.
+          Backed by a First Class degree and licensed Health Information Management experience, I clean messy datasets,
+          uncover business and operational trends, and build executive dashboards.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--fill" href="#work">View my projects</a>
-          <a class="btn btn--line" href="https://www.linkedin.com/in/peace-ikueze-b885b7337/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn--fill" href="#work">Explore 6 case studies</a>
+          <a class="btn btn--line" href="#sandbox">Try live explorer</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/peace-ikueze-b885b7337/" target="_blank" rel="noopener">
+            <span>LinkedIn ↗</span>
+          </a>
         </div>
+
+        <dl class="hero__proof" aria-label="Key highlights">
+          <div>
+            <dt>6 Dashboards</dt>
+            <dd>Power BI &amp; Excel reporting</dd>
+          </div>
+          <div>
+            <dt>First Class</dt>
+            <dd>BSc Information Science</dd>
+          </div>
+          <div>
+            <dt>Data Quality</dt>
+            <dd>Licensed HIM · 1+ yr hospital data</dd>
+          </div>
+        </dl>
       </div>
 
-      <figure class="portrait">
-        <!-- PLACEHOLDER: save her headshot as assets/peace.jpg (portrait, about 800×1000). -->
-        <img src="assets/peace.jpg" alt="Portrait of Peace Ikueze" onerror="this.parentElement.classList.add('is-empty')">
-        <span class="portrait__ph">Peace</span>
-        <figcaption class="portrait__chip">
-          <span class="chip-dot"></span> Licensed HIM Officer · 2026
-        </figcaption>
-      </figure>
+      <div class="portrait-wrap">
+        <figure class="portrait">
+          <div class="portrait__frame">
+            <img src="assets/peace.jpg" alt="Portrait of Peace Ikueze, Data Analyst" width="413" height="531" fetchpriority="high" onerror="this.closest('.portrait').classList.add('is-empty')">
+            <span class="portrait__ph" aria-hidden="true">PI</span>
+          </div>
+          <figcaption class="portrait__chip">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span>Data Analyst · Power BI · Excel · SQL</span>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- BENTO: credentials shown as data -->
+    <!-- BENTO: Analytics Capabilities & Foundation -->
     <section class="bento wrap" aria-label="At a glance">
       <article class="card card--glow card--tall">
-        <p class="mono-label">Degree</p>
-        <h3 class="card__title">BSc, First Class Honours</h3>
-        <div class="ring" aria-hidden="true">
-          <svg viewBox="0 0 120 120">
-            <circle cx="60" cy="60" r="50" class="ring__track"/>
-            <circle cx="60" cy="60" r="50" class="ring__fill"/>
-          </svg>
-          <div class="ring__label"><span>1st</span><small>Class</small></div>
+        <div class="card__head">
+          <p class="mono-label">Academic Distinction</p>
+          <span class="card__pill">2024</span>
         </div>
-        <p class="card__foot">Computer &amp; Information Science<br>(Health Information Management) · Lead City University</p>
+        <h3 class="card__title">First Class Honours</h3>
+
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 140 140">
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#D46682"/>
+                <stop offset="100%" stop-color="#8B2D47"/>
+              </linearGradient>
+            </defs>
+            <circle cx="70" cy="70" r="64" fill="none" stroke="rgba(158,59,86,0.16)" stroke-width="1.2" stroke-dasharray="2 6"/>
+            <circle cx="70" cy="70" r="52" class="ring__track"/>
+            <circle cx="70" cy="70" r="52" class="ring__fill" stroke="url(#ringGrad)"/>
+          </svg>
+          <div class="ring__label">
+            <span>1st</span>
+            <small>Class BSc</small>
+          </div>
+        </div>
+
+        <p class="card__foot">
+          <strong>BSc Computer &amp; Information Science</strong><br>
+          Health Information Management · Lead City University
+        </p>
       </article>
 
       <article class="card">
-        <p class="mono-label">Licence</p>
-        <h3 class="card__title">Health Information Management Officer</h3>
+        <div class="card__head">
+          <p class="mono-label">BI Portfolio</p>
+          <span class="card__pill card__pill--ok">Live work</span>
+        </div>
+        <p class="bignum" data-count="6">6<span>+</span></p>
+        <p class="card__foot">Complete analytical reports spanning Retail, Ecommerce, Logistics, and Operations</p>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <p class="mono-label">Domain Edge</p>
+          <span class="card__pill">HRORBN · 2026</span>
+        </div>
+        <h3 class="card__title">Health Data &amp; Governance</h3>
         <ul class="checks">
-          <li>Registered · HRORBN</li>
-          <li>Practice licence valid 2026</li>
+          <li>1+ yr hospital records &amp; reporting (NOHI)</li>
+          <li>Licensed HIM Officer trained in strict data accuracy</li>
         </ul>
-      </article>
-
-      <article class="card">
-        <p class="mono-label">Hospital experience</p>
-        <p class="bignum">1<span>yr+</span></p>
-        <p class="card__foot">Health Records Department, National Orthopaedic Hospital, Igbobi</p>
       </article>
 
       <article class="card card--wide">
-        <p class="mono-label">Toolkit</p>
+        <div class="card__head">
+          <p class="mono-label">Technical Skills &amp; Stack</p>
+          <span class="mono-label">Core capabilities</span>
+        </div>
         <ul class="tools">
-          <li><b>Excel</b><span>Cleaning, formulas, pivot tables</span></li>
-          <li><b>Power BI</b><span>Dashboards and reports</span></li>
-          <li><b>SQL</b><span>Querying and joining data</span></li>
-          <li><b>Health records</b><span>Coding, registration, data quality</span></li>
+          <li>
+            <span class="tool__ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <defs>
+                  <linearGradient id="pbi1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F7C948"/><stop offset="100%" stop-color="#D99100"/></linearGradient>
+                  <linearGradient id="pbi2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F2B229"/><stop offset="100%" stop-color="#C97F00"/></linearGradient>
+                  <linearGradient id="pbi3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E69B10"/><stop offset="100%" stop-color="#B06800"/></linearGradient>
+                </defs>
+                <rect x="14.5" y="3" width="5" height="18" rx="1.6" fill="url(#pbi3)"/>
+                <rect x="9.5" y="7.5" width="5" height="13.5" rx="1.6" fill="url(#pbi2)"/>
+                <rect x="4.5" y="12" width="5" height="9" rx="1.6" fill="url(#pbi1)"/>
+              </svg>
+            </span>
+            <div>
+              <b>Power BI</b>
+              <span>DAX measures, data modeling, KPI scorecards</span>
+              <div class="skill-chips"><span>DAX</span><span>Power Query</span><span>Data Modeling</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="tool__ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3.5" width="18" height="17" rx="3" fill="#E8F5EE" stroke="#1E7E4B" stroke-width="1.4"/>
+                <path d="M12 3.5V20.5M3 9.2H21M3 14.8H21" stroke="#1E7E4B" stroke-opacity=".35" stroke-width="1.2"/>
+                <rect x="2.2" y="6.8" width="10.4" height="10.4" rx="2.2" fill="#1D6F42"/>
+                <path d="M5.4 9.7L9.4 14.3M9.4 9.7L5.4 14.3" stroke="#fff" stroke-width="1.65" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div>
+              <b>Microsoft Excel</b>
+              <span>Pivot tables, dynamic slicers, cleaning &amp; lookup logic</span>
+              <div class="skill-chips"><span>Pivot Tables</span><span>XLOOKUP</span><span>Slicers</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="tool__ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <defs>
+                  <linearGradient id="sqlGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3B6FD4"/><stop offset="100%" stop-color="#22499E"/></linearGradient>
+                </defs>
+                <ellipse cx="12" cy="6.2" rx="7.5" ry="2.8" fill="#DCE8FC" stroke="url(#sqlGrad)" stroke-width="1.5"/>
+                <path d="M4.5 6.2V17.8C4.5 19.35 7.86 20.6 12 20.6C16.14 20.6 19.5 19.35 19.5 17.8V6.2" stroke="url(#sqlGrad)" stroke-width="1.5"/>
+                <path d="M4.5 12C4.5 13.55 7.86 14.8 12 14.8C16.14 14.8 19.5 13.55 19.5 12" stroke="url(#sqlGrad)" stroke-width="1.4" stroke-opacity=".75"/>
+                <circle cx="15.8" cy="9.4" r="1.1" fill="#2B5BC0"/>
+                <circle cx="15.8" cy="15.5" r="1.1" fill="#2B5BC0"/>
+              </svg>
+            </span>
+            <div>
+              <b>SQL</b>
+              <span>Joins, aggregations, deduplication &amp; data extraction</span>
+              <div class="skill-chips"><span>Joins</span><span>CTEs</span><span>Data Audits</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="tool__ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2.8L19.5 5.8V11.6C19.5 16.5 16.3 20.3 12 21.8C7.7 20.3 4.5 16.5 4.5 11.6V5.8L12 2.8Z" fill="#FAEBEF" stroke="#9E3B56" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M12 8.2V15.4M8.4 11.8H15.6" stroke="#9E3B56" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div>
+              <b>Health Data &amp; QA</b>
+              <span>Records governance, coding accuracy &amp; clinical reporting</span>
+              <div class="skill-chips"><span>HRORBN</span><span>Data Quality</span><span>Reporting</span></div>
+            </div>
+          </li>
         </ul>
       </article>
     </section>
 
-    <!-- ABOUT (Function-style founding statement) -->
-    <section id="about" class="statement wrap section">
-      <h2 class="h2">
-        I started in health records, with a single focus:
-        <em>making hospital data useful.</em>
-      </h2>
-      <div class="statement__body">
-        <!-- CHECK: confirm these hospital duties match what she actually did, and edit if needed. -->
-        <p>
-          In the Health Records Department at the National Orthopaedic Hospital, Igbobi, I registered patients,
-          managed medical records and compiled records data for hospital reports. I saw how much data hospitals collect,
-          and how little of it turns into decisions.
-        </p>
-        <p>
-          So I added data analysis to my health information background. I graduated with First Class Honours from
-          Lead City University, became a registered and licensed Health Information Management Officer, and trained in
-          data analysis with Bloomy Technologies and New Horizons.
-        </p>
-        <p class="strong">Clean data. Clear insight. Better care.</p>
+    <!-- PROJECTS: Asymmetric Editorial Showcase (Flagship + 2x2 + Excel Spotlight) -->
+    <section id="work" class="wrap section">
+      <div class="head-row">
+        <div>
+          <p class="eyebrow">01 · Selected Case Studies</p>
+          <h2 class="h2">Analytics &amp; BI <span class="accent">case studies</span></h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by tool">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All (6)</button>
+          <button class="filter-btn" type="button" data-filter="powerbi" role="tab" aria-selected="false">Power BI (5)</button>
+          <button class="filter-btn" type="button" data-filter="excel" role="tab" aria-selected="false">Excel (1)</button>
+        </div>
+      </div>
+
+      <p class="section-sub">Every project follows a clear consulting structure: business question, methodology, verified findings, and an actionable recommendation. Click any project to inspect the complete report.</p>
+
+      <div class="projects" id="project-grid">
+        <!-- Project 1: Flagship Full-Width Editorial Feature -->
+        <article class="project project--featured" data-category="powerbi" data-index="0" tabindex="0" role="button" aria-label="Inspect Adidas US Sales Analysis Dashboard">
+          <div class="project__media">
+            <img src="assets/projects/adidas-sales.jpg" alt="Adidas US Sales Analysis Power BI Dashboard showing $120.17M revenue and $47.22M profit" loading="lazy">
+            <span class="project__badge">Flagship Case Study</span>
+            <span class="project__zoom">Inspect full report ↗</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill-tag pill-tag--pbi">Power BI</span>
+              <span class="project__domain">Retail Analytics · 6 Visuals</span>
+            </div>
+            <h3>Adidas US Sales &amp; Margin Dashboard</h3>
+            <p class="project__question"><strong>Business Question:</strong> Which regions, product lines, and retail partners actually drive operating profit across $120.17M in US sales?</p>
+            <p class="project__takeaway"><span>Key takeaway:</span> West ($36M sales) and Men's Street Footwear ($28M) led profitability, while In Store and Outlet drove 72% of unit volume.</p>
+            <ul class="kpi-strip">
+              <li><b>$120.17M</b><span>Total Revenue</span></li>
+              <li><b>$47.22M</b><span>Operating Profit</span></li>
+              <li><b>2M</b><span>Units Sold</span></li>
+            </ul>
+            <span class="project__cta">Read full case study &amp; recommendation →</span>
+          </div>
+        </article>
+
+        <!-- Project 2: Project Management -->
+        <article class="project" data-category="powerbi" data-index="1" tabindex="0" role="button" aria-label="Inspect Project Management Analysis Report">
+          <div class="project__media">
+            <img src="assets/projects/project-management.jpg" alt="Project Management Analysis Power BI Report showing 99 projects and 238M income generation" loading="lazy">
+            <span class="project__zoom">Read case study ↗</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill-tag pill-tag--pbi">Power BI</span>
+              <span class="project__domain">Operations &amp; PMO</span>
+            </div>
+            <h3>Enterprise Project Management Report</h3>
+            <p class="project__question"><strong>Question:</strong> Where is project capital generating value across departments, and where are initiatives stalling?</p>
+            <p class="project__takeaway"><span>Key takeaway:</span> Flagged a 27.3% cancellation rate and 17.2% on hold share across 99 projects, exposing high complexity spend concentration.</p>
+            <ul class="kpi-strip">
+              <li><b>99</b><span>Projects</span></li>
+              <li><b>238M</b><span>Income Gen.</span></li>
+              <li><b>30.3%</b><span>Completed</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 3: Tuye Gadgets -->
+        <article class="project" data-category="powerbi" data-index="2" tabindex="0" role="button" aria-label="Inspect Tuye Gadget Analysis Report">
+          <div class="project__media">
+            <img src="assets/projects/tuye-gadgets.jpg" alt="Tuye Gadget Analysis Power BI Report showing 34.49M revenue and 185.95K orders" loading="lazy">
+            <span class="project__zoom">Read case study ↗</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill-tag pill-tag--pbi">Power BI</span>
+              <span class="project__domain">Ecommerce</span>
+            </div>
+            <h3>Tuye Gadget Electronics Sales Report</h3>
+            <p class="project__question"><strong>Question:</strong> Which SKUs, cities, and shopping windows generate the highest electronics sales volume?</p>
+            <p class="project__takeaway"><span>Key takeaway:</span> Separated flagship revenue leaders (MacBook Pro 8.0M, San Francisco 8.3M) from repeat volume staples like AAA Batteries (31K units).</p>
+            <ul class="kpi-strip">
+              <li><b>34.49M</b><span>Revenue</span></li>
+              <li><b>185.95K</b><span>Orders</span></li>
+              <li><b>19</b><span>Products</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 4: Shipping Dataset -->
+        <article class="project" data-category="powerbi" data-index="3" tabindex="0" role="button" aria-label="Inspect Shipping Dataset Analysis Report">
+          <div class="project__media">
+            <img src="assets/projects/shipping-analysis.jpg" alt="Shipping Dataset Analysis Power BI Report showing 75.32% on time delivery and ₦580K charges" loading="lazy">
+            <span class="project__zoom">Read case study ↗</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill-tag pill-tag--pbi">Power BI</span>
+              <span class="project__domain">Logistics &amp; Supply Chain</span>
+            </div>
+            <h3>Nigerian Shipping &amp; Logistics Report</h3>
+            <p class="project__question"><strong>Question:</strong> Which interstate courier routes earn the most revenue, and what days trigger delivery bottlenecks?</p>
+            <p class="project__takeaway"><span>Key takeaway:</span> Identified Abuja to Ibadan as the top revenue corridor and pinpointed Tuesday as the peak delay bottleneck across 77 shipments.</p>
+            <ul class="kpi-strip">
+              <li><b>₦580K</b><span>Charges</span></li>
+              <li><b>75.3%</b><span>On Time</span></li>
+              <li><b>77</b><span>Shipments</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 5: Global Sales Analysis -->
+        <article class="project" data-category="powerbi" data-index="4" tabindex="0" role="button" aria-label="Inspect Multi Region Sales and Segment Dashboard">
+          <div class="project__media">
+            <img src="assets/projects/global-sales.jpg" alt="Sales Analysis Power BI Dashboard showing ₦14.1M revenue and 158K units across customer segments" loading="lazy">
+            <span class="project__zoom">Read case study ↗</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill-tag pill-tag--pbi">Power BI</span>
+              <span class="project__domain">Global Retail</span>
+            </div>
+            <h3>Multi Region Sales &amp; Segment Dashboard</h3>
+            <p class="project__question"><strong>Question:</strong> How do customer segments and international markets compare on both order volume and net profitability?</p>
+            <p class="project__takeaway"><span>Key takeaway:</span> Consumer accounts delivered 50.9% of total revenue while LATAM and Europe accounted for nearly all regional profit.</p>
+            <ul class="kpi-strip">
+              <li><b>₦14.1M</b><span>Revenue</span></li>
+              <li><b>158K</b><span>Quantity</span></li>
+              <li><b>50.9%</b><span>Consumer</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 6: Full-Width Excel Spotlight -->
+        <article class="project project--featured project--excel-spot" data-category="excel" data-index="5" tabindex="0" role="button" aria-label="Inspect Vrinda Store 2022 Excel Analysis Report">
+          <div class="project__media">
+            <img src="assets/projects/vrinda-store.jpg" alt="Vrinda Store 2022 Analysis Report built in Microsoft Excel with interactive channel slicers" loading="lazy">
+            <span class="project__badge project__badge--excel">Excel Spotlight</span>
+            <span class="project__zoom">Inspect full report ↗</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill-tag pill-tag--excel">Microsoft Excel</span>
+              <span class="project__domain">Customer &amp; Channel Analytics</span>
+            </div>
+            <h3>Vrinda Store 2022 Annual Sales Report</h3>
+            <p class="project__question"><strong>Business Question:</strong> Who is the core buyer demographic, and which ecommerce marketplaces drive the strongest annual orders?</p>
+            <p class="project__takeaway"><span>Key takeaway:</span> Women drove 65% of purchases (led by ages 30 to 49), with Amazon, Myntra, and Flipkart generating the bulk of annual store revenue.</p>
+            <ul class="kpi-strip">
+              <li><b>65%</b><span>Women Buyers</span></li>
+              <li><b>Top 10</b><span>States Ranked</span></li>
+              <li><b>7</b><span>Channel Slicers</span></li>
+            </ul>
+            <span class="project__cta">Read full Excel case study &amp; recommendation →</span>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- HOW I WORK (Function "Testing is easy") -->
+    <!-- INTERACTIVE LIVE BI EXPLORER (Proof of BI UX, Field Parameters & Slicers) -->
+    <section id="sandbox" class="wrap section">
+      <div class="sandbox">
+        <div class="sandbox__head">
+          <div>
+            <p class="eyebrow eyebrow--light">02 · Live Interactive Proof</p>
+            <h2 class="h2 h2--light">Explore the Adidas dataset <span class="accent-light">live</span></h2>
+            <p class="sandbox__sub">
+              Static screenshots only tell half the story. Test how I structure executive Power BI field parameters and slicers using real regional figures from my Adidas US Sales report.
+            </p>
+          </div>
+          <div class="sandbox__controls">
+            <div class="ctrl-group">
+              <span class="ctrl-label">Metric (Field Parameter)</span>
+              <div class="seg" role="tablist" aria-label="Choose metric">
+                <button class="seg__btn is-active" type="button" data-metric="revenue" role="tab" aria-selected="true">Revenue</button>
+                <button class="seg__btn" type="button" data-metric="profit" role="tab" aria-selected="false">Profit</button>
+                <button class="seg__btn" type="button" data-metric="margin" role="tab" aria-selected="false">Margin %</button>
+              </div>
+            </div>
+            <div class="ctrl-group">
+              <span class="ctrl-label">Region Slicer</span>
+              <div class="seg" role="tablist" aria-label="Filter region">
+                <button class="seg__btn is-active" type="button" data-region="all" role="tab" aria-selected="true">All US</button>
+                <button class="seg__btn" type="button" data-region="top" role="tab" aria-selected="false">Top 3</button>
+                <button class="seg__btn" type="button" data-region="growth" role="tab" aria-selected="false">Growth Markets</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sandbox__body">
+          <div class="sb-kpis">
+            <div class="sb-kpi">
+              <span class="sb-kpi__label" id="sb-k1-label">Selected Revenue</span>
+              <strong id="sb-k1-val">$120.0M</strong>
+              <small id="sb-k1-sub">Across 5 US regions</small>
+            </div>
+            <div class="sb-kpi">
+              <span class="sb-kpi__label" id="sb-k2-label">Operating Profit</span>
+              <strong id="sb-k2-val">$47.0M</strong>
+              <small id="sb-k2-sub">39.2% blended margin</small>
+            </div>
+            <div class="sb-kpi">
+              <span class="sb-kpi__label">Leading Region</span>
+              <strong id="sb-k3-val">West</strong>
+              <small id="sb-k3-sub">$36.0M sales · 30.0% share</small>
+            </div>
+          </div>
+
+          <div class="sb-chart-wrap">
+            <div class="sb-chart-head">
+              <span id="sb-chart-title">Regional Revenue Breakdown (USD)</span>
+              <span class="sb-hint">Hover or tap any bar to inspect details</span>
+            </div>
+            <div class="sb-bars" id="sb-bars" aria-live="polite"></div>
+          </div>
+
+          <div class="sb-insight" id="sb-insight">
+            <span class="sb-insight__tag">Analyst Note</span>
+            <p id="sb-insight-text">West ($36M) and Northeast ($25M) deliver 50.8% of total US revenue, while South posts the highest regional operating margin at 42.9%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT I BRING TO YOUR TEAM (Consulting Value Pillars) -->
+    <section class="wrap section" aria-label="Core deliverables">
+      <div class="section-head">
+        <p class="eyebrow">03 · What I Deliver</p>
+        <h2 class="h2">Built for teams that need <span class="accent">answers fast</span></h2>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="pillar__num">01</span>
+          <h3>Executive BI Dashboards</h3>
+          <p>Clean Power BI and Excel reporting suites with field parameters, slicers, and clear visual hierarchy designed for non technical leaders.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">02</span>
+          <h3>Data Hygiene &amp; SQL Audits</h3>
+          <p>Thorough deduplication, schema standardization, and query validation backed by real clinical health records governance experience.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">03</span>
+          <h3>Actionable Business Stories</h3>
+          <p>Every chart connects directly to a decision: identifying margin drivers, fulfillment bottlenecks, customer cohorts, and budget leaks.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="statement wrap section">
+      <div class="statement__head">
+        <p class="eyebrow">04 · About</p>
+        <h2 class="h2">
+          A Data Analyst trained in <span class="accent">strict operational accuracy.</span>
+        </h2>
+      </div>
+      <div class="statement__body">
+        <p>
+          I help organisations turn messy spreadsheets and scattered operational records into clear, trustworthy reporting.
+          Across retail, ecommerce, logistics, project operations, and healthcare, I build structured data models
+          and interactive dashboards in <strong>Power BI</strong>, <strong>Excel</strong>, and <strong>SQL</strong>.
+        </p>
+        <p>
+          My analytical discipline began in the Health Records Department at the National Orthopaedic Hospital,
+          Igbobi, where a single missing entry or duplicate record directly affects institutional reporting. Building on a
+          <strong>First Class Honours BSc</strong> from Lead City University and practical analytics training at
+          Bloomy Technologies and New Horizons, I bring clinical data hygiene to every business question I solve.
+        </p>
+        <blockquote class="pullquote">Clean data. Sharp analysis. Confident decisions.</blockquote>
+        <p class="signature">Peace Ikueze · Data Analyst &amp; Licensed HIM Officer · Lagos, Nigeria</p>
+      </div>
+    </section>
+
+    <!-- HOW I WORK (Realistic BI Visuals + Interactive SQL Proof) -->
     <section id="process" class="wrap section">
-      <h2 class="h2 center">Data made <em>simple</em></h2>
+      <div class="section-head center">
+        <p class="eyebrow">05 · Analytical Workflow</p>
+        <h2 class="h2">From raw tables to <span class="accent">executive clarity</span></h2>
+      </div>
+
       <div class="steps">
+        <!-- Step 1: Interactive Data QA / SQL Proof -->
         <article class="step">
-          <p class="step__n">01</p>
-          <h3 class="step__t">Clean the records</h3>
-          <p class="step__d">Fix duplicates, blanks and messy entries so every number can be trusted.</p>
-          <div class="mini mini--rows" aria-hidden="true">
-            <div><span class="x">Okafor Chioma</span><em>Duplicate</em></div>
-            <div><span>Chioma Okafor</span><em class="ok">Kept</em></div>
-            <div><span>— blank —</span><em>Not recorded</em></div>
+          <div class="step__top">
+            <span class="step__n">Step 01</span>
+            <span class="step__tag">Power Query · SQL</span>
+          </div>
+          <h3 class="step__t">Audit &amp; clean the dataset</h3>
+          <p class="step__d">Resolve duplicates, schema mismatches, and missing values before a single chart is built.</p>
+
+          <div class="ui-card ui-card--table">
+            <div class="ui-card__chrome">
+              <div class="mini-tabs" role="tablist" aria-label="Switch between QA table and SQL query">
+                <button class="mini-tab is-active" type="button" data-pane="qa" role="tab" aria-selected="true">Data QA</button>
+                <button class="mini-tab" type="button" data-pane="sql" role="tab" aria-selected="false">SQL Query</button>
+              </div>
+              <span class="ui-badge ui-badge--ok">99.6% valid</span>
+            </div>
+
+            <div class="ui-pane" data-pane-content="qa">
+              <div class="ui-table">
+                <div class="ui-table__head">
+                  <span>ID</span><span>Entity</span><span>Status</span>
+                </div>
+                <div class="ui-table__row is-removed">
+                  <code>#4082</code><span class="strike">Okafor, Chioma</span><em class="chip-warn">Duplicate</em>
+                </div>
+                <div class="ui-table__row">
+                  <code>#4083</code><span>Chioma Okafor</span><em class="chip-ok">Verified</em>
+                </div>
+                <div class="ui-table__row">
+                  <code>#4084</code><span>Lagos · Route B</span><em class="chip-fix">Trimmed</em>
+                </div>
+              </div>
+            </div>
+
+            <div class="ui-pane" data-pane-content="sql" hidden>
+              <pre class="sql-box"><code><span class="kw">WITH</span> ranked <span class="kw">AS</span> (
+  <span class="kw">SELECT</span> *, <span class="fn">ROW_NUMBER</span>() <span class="kw">OVER</span> (
+    <span class="kw">PARTITION BY</span> order_id, region
+    <span class="kw">ORDER BY</span> updated_at <span class="kw">DESC</span>
+  ) <span class="kw">AS</span> rn <span class="kw">FROM</span> staging_orders
+)
+<span class="kw">SELECT</span> * <span class="kw">FROM</span> ranked <span class="kw">WHERE</span> rn = 1;</code></pre>
+            </div>
           </div>
         </article>
+
+        <!-- Step 2: Realistic Area Chart with Tooltip & Gridlines -->
         <article class="step">
-          <p class="step__n">02</p>
-          <h3 class="step__t">Find the pattern</h3>
-          <p class="step__d">Use the right measure, like the median wait, not an average one outlier distorts.</p>
-          <div class="mini mini--range" aria-hidden="true">
-            <svg viewBox="0 0 220 90">
-              <rect x="10" y="10" width="200" height="22" rx="4" class="r1"/>
-              <rect x="10" y="36" width="200" height="22" rx="4" class="r2"/>
-              <rect x="10" y="62" width="200" height="22" rx="4" class="r1"/>
-              <polyline points="30,70 70,47 110,52 150,44 190,47" class="ln"/>
-              <circle cx="110" cy="52" r="4" class="pt"/><circle cx="190" cy="47" r="4" class="pt"/>
+          <div class="step__top">
+            <span class="step__n">Step 02</span>
+            <span class="step__tag">DAX · Statistics</span>
+          </div>
+          <h3 class="step__t">Model &amp; uncover trends</h3>
+          <p class="step__d">Segment cohorts, measure seasonality, and pick robust metrics that outliers cannot distort.</p>
+
+          <div class="ui-card ui-card--chart" aria-hidden="true">
+            <div class="ui-card__chrome">
+              <span class="ui-title">Revenue Trend · YoY</span>
+              <span class="ui-delta">+18.4%</span>
+            </div>
+            <svg class="bi-chart" viewBox="0 0 280 128" fill="none">
+              <defs>
+                <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#9E3B56" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#9E3B56" stop-opacity="0.01"/>
+                </linearGradient>
+              </defs>
+              <text x="4" y="20" class="bi-axis">$14M</text>
+              <line x1="36" y1="16" x2="272" y2="16" stroke="#EAE2DE" stroke-width="1"/>
+              <text x="4" y="54" class="bi-axis">$10M</text>
+              <line x1="36" y1="50" x2="272" y2="50" stroke="#EAE2DE" stroke-width="1"/>
+              <text x="4" y="88" class="bi-axis">$6M</text>
+              <line x1="36" y1="84" x2="272" y2="84" stroke="#EAE2DE" stroke-width="1"/>
+              <line x1="36" y1="112" x2="272" y2="112" stroke="#DCD2CD" stroke-width="1"/>
+
+              <line x1="36" y1="62" x2="272" y2="62" stroke="#9E3B56" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 3"/>
+              <rect x="218" y="53" width="52" height="16" rx="4" fill="#FAF2F4"/>
+              <text x="224" y="64" class="bi-med">MEDIAN</text>
+
+              <path d="M40 94 C 66 90, 78 68, 102 72 C 126 76, 140 44, 166 48 C 192 52, 206 24, 232 28 C 248 30, 260 36, 268 32 L 268 112 L 40 112 Z" fill="url(#areaFill)"/>
+              <path d="M40 94 C 66 90, 78 68, 102 72 C 126 76, 140 44, 166 48 C 192 52, 206 24, 232 28 C 248 30, 260 36, 268 32" stroke="#9E3B56" stroke-width="2.4" stroke-linecap="round"/>
+
+              <line x1="232" y1="28" x2="232" y2="112" stroke="#9E3B56" stroke-opacity="0.25" stroke-width="1"/>
+              <circle cx="232" cy="28" r="6.5" fill="#9E3B56" fill-opacity="0.18"/>
+              <circle cx="232" cy="28" r="3.5" fill="#FFFFFF" stroke="#9E3B56" stroke-width="2.2"/>
+              <rect x="148" y="8" width="76" height="22" rx="6" fill="#1E171A"/>
+              <text x="156" y="22" class="bi-tip">Peak $12.8M</text>
+
+              <text x="40" y="124" class="bi-axis">Q1</text>
+              <text x="108" y="124" class="bi-axis">Q2</text>
+              <text x="174" y="124" class="bi-axis">Q3</text>
+              <text x="248" y="124" class="bi-axis">Q4</text>
             </svg>
           </div>
         </article>
+
+        <!-- Step 3: Realistic Mini Executive BI Dashboard -->
         <article class="step">
-          <p class="step__n">03</p>
-          <h3 class="step__t">Share what matters</h3>
-          <p class="step__d">Build dashboards a busy manager understands in one glance.</p>
-          <div class="mini mini--dash" aria-hidden="true">
-            <div class="kpi"><small>Admissions</small><b>1,284</b></div>
-            <div class="kpi"><small>Median wait</small><b>32 min</b></div>
-            <div class="spark"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:50%"></i><i style="--h:80%"></i><i style="--h:70%"></i><i style="--h:95%"></i></div>
+          <div class="step__top">
+            <span class="step__n">Step 03</span>
+            <span class="step__tag">Power BI · Excel</span>
+          </div>
+          <h3 class="step__t">Deliver actionable BI</h3>
+          <p class="step__d">Design interactive dashboards with clean visual hierarchy, slicers, and clear KPI recommendations.</p>
+
+          <div class="ui-card ui-card--bi" aria-hidden="true">
+            <div class="ui-card__chrome">
+              <span class="ui-title">Executive_KPI.pbix</span>
+              <span class="ui-slicer">FY 2025 ▾</span>
+            </div>
+            <div class="bi-kpis">
+              <div class="bi-kpi">
+                <small>On Time Rate</small>
+                <div class="bi-kpi__val"><b>75.3%</b><span class="ui-delta">+4.1%</span></div>
+              </div>
+              <div class="bi-kpi">
+                <small>Net Margin</small>
+                <div class="bi-kpi__val"><b>39.3%</b><span class="ui-delta">+2.8%</span></div>
+              </div>
+            </div>
+            <div class="bi-bars">
+              <div class="bi-bar"><span style="--h:52%"></span><small>Jul</small></div>
+              <div class="bi-bar"><span style="--h:68%"></span><small>Aug</small></div>
+              <div class="bi-bar"><span style="--h:60%"></span><small>Sep</small></div>
+              <div class="bi-bar"><span style="--h:84%"></span><small>Oct</small></div>
+              <div class="bi-bar"><span style="--h:76%"></span><small>Nov</small></div>
+              <div class="bi-bar is-peak"><span style="--h:96%"></span><small>Dec</small></div>
+            </div>
           </div>
         </article>
-      </div>
-      <p class="note center">Sample figures for illustration.</p>
-    </section>
-
-    <!-- PROJECTS (Function Journal style) -->
-    <section id="work" class="wrap section">
-      <div class="head-row">
-        <h2 class="h2">Selected <em>projects</em></h2>
-        <p class="muted">Case studies in health data, from raw records to decisions.</p>
-      </div>
-      <!-- PLACEHOLDER: replace each card with a real project. Put the link in href,
-           swap the cover for a dashboard screenshot (assets/project-1.jpg …), remove the "Coming soon" badge. -->
-      <div class="projects">
-        <a class="project" href="#">
-          <div class="project__cover cv1"><span class="soon">Coming soon</span></div>
-          <p class="pill-tag">Power BI</p>
-          <h3>Hospital admissions dashboard</h3>
-          <p class="muted">Admissions by month, ward and diagnosis.</p>
-        </a>
-        <a class="project" href="#">
-          <div class="project__cover cv2"><span class="soon">Coming soon</span></div>
-          <p class="pill-tag">Excel</p>
-          <h3>Patient waiting-time analysis</h3>
-          <p class="muted">Median waits, bottlenecks and peak hours.</p>
-        </a>
-        <a class="project" href="#">
-          <div class="project__cover cv3"><span class="soon">Coming soon</span></div>
-          <p class="pill-tag">SQL · Excel</p>
-          <h3>Duplicate patient records audit</h3>
-          <p class="muted">Finding and fixing repeat registrations.</p>
-        </a>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
-    <section class="wrap section split">
-      <h2 class="h2">My <em>journey</em></h2>
+    <section id="journey" class="wrap section split">
+      <div class="split__sticky">
+        <p class="eyebrow">06 · Experience &amp; Training</p>
+        <h2 class="h2">Background &amp; <span class="accent">journey</span></h2>
+        <p class="muted side-note">Practical analytics training grounded in real institutional data management.</p>
+      </div>
       <ol class="timeline">
-        <li>
+        <li class="timeline__current">
           <p class="mono-label">2025</p>
           <h3>Data Analysis Training Program</h3>
-          <p class="muted">Bloomy Technologies · Data cleaning, analysis and dashboard reporting.</p>
+          <p class="muted">Bloomy Technologies · Complete data cleaning, Power BI dashboard development, SQL querying, and executive business reporting across retail, logistics, and operations datasets.</p>
         </li>
         <li>
           <p class="mono-label">Nov 2024</p>
           <h3>Registered Health Information Management Officer</h3>
-          <p class="muted">Health Records Officers Registration Board of Nigeria · Licence renewed for 2026.</p>
+          <p class="muted">Health Records Officers Registration Board of Nigeria (HRORBN) · Professional practice licence active through 2026.</p>
         </li>
         <li>
-          <p class="mono-label">2021 — Oct 2024</p>
-          <h3>BSc Computer &amp; Information Science, First Class</h3>
-          <p class="muted">Lead City University, Ibadan · Health Information Management option.</p>
+          <p class="mono-label">2021 to Oct 2024</p>
+          <h3>BSc Computer &amp; Information Science, First Class Honours</h3>
+          <p class="muted">Lead City University, Ibadan · Health Information Management option, building a strong foundation in databases, information systems, and structured data analysis.</p>
         </li>
         <li>
-          <p class="mono-label">Jul 2022 — Sep 2023</p>
-          <h3>Health Records Intern (SIWES)</h3>
-          <p class="muted">National Orthopaedic Hospital, Igbobi, Lagos · Patient registration, records management, case-note retrieval, hospital reporting data.</p>
+          <p class="mono-label">Jul 2022 to Sep 2023</p>
+          <h3>Health Records &amp; Reporting Intern (SIWES)</h3>
+          <p class="muted">National Orthopaedic Hospital, Igbobi, Lagos · Patient registration, medical record quality auditing, case note retrieval, and compiling institutional data for hospital reporting.</p>
         </li>
         <li>
           <p class="mono-label">Feb 2023</p>
           <h3>Data Analytics Using Advanced Excel</h3>
-          <p class="muted">New Horizons · Formulas, pivot tables and reporting.</p>
+          <p class="muted">New Horizons · Advanced formulas, dynamic pivot tables, data cleaning workflows, and KPI dashboard reporting.</p>
         </li>
-        <!-- PLACEHOLDER: add her National Diploma here (school name + years). -->
+        <!-- PLACEHOLDER: add her National Diploma or any additional LinkedIn roles here if applicable. -->
       </ol>
     </section>
 
-    <!-- CREDENTIALS (Superpower list style) -->
+    <!-- CREDENTIALS -->
     <section id="credentials" class="wrap section split">
-      <div>
+      <div class="split__sticky">
+        <p class="eyebrow">07 · Verification</p>
         <h2 class="h2">Credentials</h2>
-        <p class="muted side-note">Verified certificates and memberships.</p>
+        <p class="muted side-note">Verified training, degrees, licences, and professional memberships.</p>
       </div>
       <ul class="creds">
-        <li><span class="ico">✚</span><span class="creds__name">Licensed Health Information Management Officer</span><span class="creds__meta">HRORBN · 2026</span></li>
-        <li><span class="ico">◆</span><span class="creds__name">Data Analysis Training Program</span><span class="creds__meta">Bloomy Technologies · 2025</span></li>
-        <li><span class="ico">✦</span><span class="creds__name">BSc, First Class Honours</span><span class="creds__meta">Lead City University · 2024</span></li>
-        <li><span class="ico">●</span><span class="creds__name">Graduate Member</span><span class="creds__meta">IPD-CRM · 2024</span></li>
-        <li><span class="ico">▲</span><span class="creds__name">Data Analytics Using Advanced Excel</span><span class="creds__meta">New Horizons · 2023</span></li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <rect x="4" y="12" width="4" height="8" rx="1" fill="#D99100"/>
+              <rect x="10" y="8" width="4" height="12" rx="1" fill="#C47900"/>
+              <rect x="16" y="4" width="4" height="16" rx="1" fill="#9E3B56"/>
+            </svg>
+          </span>
+          <span class="creds__name">Data Analysis Training Program</span>
+          <span class="creds__meta">Bloomy Technologies · 2025</span>
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#1D6F42" stroke-width="1.7" fill="#E8F5EE"/>
+              <path d="M9 4V20M3 10H21" stroke="#1D6F42" stroke-width="1.5"/>
+            </svg>
+          </span>
+          <span class="creds__name">Data Analytics Using Advanced Excel</span>
+          <span class="creds__meta">New Horizons · 2023</span>
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" fill="#FAEBEF" stroke="#9E3B56" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M6 11V16.5C6 18 8.7 19.5 12 19.5C15.3 19.5 18 18 18 16.5V11" stroke="#9E3B56" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="creds__name">BSc Computer &amp; Information Science (First Class)</span>
+          <span class="creds__meta">Lead City University · 2024</span>
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L19 6V11.5C19 16 16 19.5 12 21C8 19.5 5 16 5 11.5V6L12 3Z" fill="#FAEBEF" stroke="#9E3B56" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M9.5 12L11.2 13.7L14.8 10" stroke="#9E3B56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="creds__name">Licensed Health Information Management Officer</span>
+          <span class="creds__meta">HRORBN · Active 2026</span>
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="8.5" r="4" fill="#FAEBEF" stroke="#9E3B56" stroke-width="1.6"/>
+              <path d="M5 19.5C5.8 16.2 8.6 14.5 12 14.5C15.4 14.5 18.2 16.2 19 19.5" stroke="#9E3B56" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="creds__name">Graduate Member</span>
+          <span class="creds__meta">IPD CRM · 2024</span>
+        </li>
       </ul>
     </section>
 
-    <!-- CONTACT (Function "We're here to help") -->
+    <!-- CONTACT -->
     <section id="contact" class="wrap section contact">
-      <h2 class="h2 center">Let's work <em>together</em></h2>
-      <div class="contact__card contact__card--main">
-        <span class="badge">Open to roles</span>
-        <h3 class="contact__t">Hiring a data analyst?</h3>
-        <p class="muted">I'm open to Data Analyst and Healthcare Data Analyst roles: remote, hybrid or on-site in Lagos.</p>
-        <div class="contact__actions">
-          <!-- PLACEHOLDER: replace with her real email (both the mailto and the text below). -->
-          <a class="btn btn--fill" href="mailto:hello@peaceikueze.com">Email me</a>
-          <a class="btn btn--line" href="https://www.linkedin.com/in/peace-ikueze-b885b7337/" target="_blank" rel="noopener">Message on LinkedIn</a>
-        </div>
-      </div>
       <div class="contact__card">
-        <h3 class="contact__t">Send an email</h3>
-        <p class="muted">Best for project enquiries and interviews: <a class="link" href="mailto:hello@peaceikueze.com">hello@peaceikueze.com</a></p>
+        <span class="badge"><span class="badge__dot" aria-hidden="true"></span>Available for hire</span>
+        <h2 class="h2 center">Let's work <span class="accent">together</span></h2>
+        <p class="contact__lead">
+          Looking for a detail focused Data Analyst or BI Analyst? I'm open to full time, contract, remote, hybrid, or onsite roles in Lagos.
+        </p>
+        <div class="contact__actions">
+          <a class="btn btn--fill" href="mailto:peaceikueze@gmail.com">Email me</a>
+          <a class="btn btn--line" href="https://www.linkedin.com/in/peace-ikueze-b885b7337/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+        </div>
+        <div class="contact__copy">
+          <span class="muted">Direct email:</span>
+          <button class="copy-btn" type="button" data-email="peaceikueze@gmail.com" aria-live="polite">
+            <span class="copy-btn__text">peaceikueze@gmail.com</span>
+            <span class="copy-btn__tag">Copy</span>
+          </button>
+        </div>
       </div>
     </section>
 
   </main>
 
+  <!-- CASE STUDY LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+    <div class="lightbox__backdrop" data-close></div>
+    <div class="lightbox__panel">
+      <div class="lightbox__head">
+        <div class="lightbox__tags">
+          <span class="pill-tag" id="lb-tool">Power BI</span>
+          <span class="project__domain" id="lb-domain">Retail Analytics</span>
+        </div>
+        <div class="lightbox__controls">
+          <button class="lb-btn" type="button" id="lb-prev" aria-label="Previous project">←</button>
+          <button class="lb-btn" type="button" id="lb-next" aria-label="Next project">→</button>
+          <button class="lb-btn lb-btn--close" type="button" data-close aria-label="Close modal">✕</button>
+        </div>
+      </div>
+
+      <div class="lightbox__media">
+        <img id="lb-img" src="" alt="">
+      </div>
+
+      <div class="lightbox__content">
+        <h3 id="lb-title">Project Title</h3>
+
+        <div class="cs-grid">
+          <div class="cs-block">
+            <p class="cs-label">Business Question</p>
+            <p id="lb-question"></p>
+          </div>
+          <div class="cs-block">
+            <p class="cs-label">Approach &amp; Tools</p>
+            <p id="lb-approach"></p>
+          </div>
+        </div>
+
+        <div class="cs-section">
+          <p class="cs-label">Key Analytical Findings</p>
+          <ul class="lightbox__findings" id="lb-findings"></ul>
+        </div>
+
+        <div class="cs-rec">
+          <p class="cs-label">Business Recommendation</p>
+          <p id="lb-rec"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="wrap">
-      <p class="wordmark">Peace <em>Ikueze</em></p>
+      <p class="wordmark">Peace <span class="accent">Ikueze</span></p>
       <div class="footer__base">
         <span>© <span id="year">2026</span> Peace Ikueze · Lagos, Nigeria</span>
-        <span>Healthcare Data Analyst</span>
-        <a href="#top">Back to top ↑</a>
+        <span>Data Analyst · Power BI · Excel · SQL</span>
+        <div class="footer__links">
+          <a href="https://www.linkedin.com/in/peace-ikueze-b885b7337/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
       </div>
     </div>
   </footer>
