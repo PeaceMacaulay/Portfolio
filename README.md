@@ -1,4 +1,4 @@
-# Peace Ikueze — Portfolio
+# Peace Macaulay — Portfolio
 
 A one-page portfolio. Plain HTML, CSS and JS: no build step.
 Open `index.html` in a browser to view it.
